@@ -1,0 +1,13 @@
+{
+  "name": "ontology-api",
+  "version": "1.0.0",
+  "description": "API for Kanban board",
+  "main": "ontology-api.js",
+  "scripts": {
+    "start": "node ontology-api.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5"
+  }
+}
